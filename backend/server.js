@@ -135,6 +135,8 @@ app.get('/api/health', async (req, res) => {
     await pool.query('SELECT 1');
     res.json({ status: 'ok', database: 'connected' });
   } catch (error) {
+    const errorCode = error && typeof error === 'object' && 'code' in error ? error.code : 'unknown';
+    console.error('Database health check failed:', errorCode || 'unknown');
     return sendError(res, 503, 'SERVICE_UNAVAILABLE', req, { status: 'unavailable' });
   }
 });

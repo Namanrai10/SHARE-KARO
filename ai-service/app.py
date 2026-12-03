@@ -86,6 +86,8 @@ def preprocess(image):
 
 
 def classify(image):
+    if SESSION is None and MODEL_ERROR is None:
+        load_model()
     if SESSION is None:
         return {"label": "unknown", "category": "others", "confidence": 0.0, "fallback": True}
     tensor = preprocess(image)
@@ -190,8 +192,6 @@ def recommend():
     except ValueError:
         return jsonify({"ids": [item.get("id") for item in items[:12]], "fallback": True})
 
-
-load_model()
 
 if __name__ == "__main__":
     app.run(host="0.0.0.0", port=int(os.getenv("PORT", "5001")), debug=False)
