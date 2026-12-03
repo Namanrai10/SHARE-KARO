@@ -1,0 +1,26 @@
+{
+  "name": "sharekaro",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A bilingual resource-sharing and rental platform for India",
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "scripts": {
+    "dev": "concurrently -k -n backend,frontend,ai -c blue,green,magenta \"npm:dev:backend\" \"npm:dev:frontend\" \"npm:dev:ai\"",
+    "dev:backend": "npm run dev --prefix backend",
+    "dev:frontend": "npm run dev --prefix frontend",
+    "dev:ai": "node scripts/run-ai.js",
+    "start": "npm start --prefix backend",
+    "install:all": "npm install && npm install --prefix backend && npm install --prefix frontend && npm run setup:ai",
+    "setup:ai": "node scripts/setup-ai.js",
+    "setup-db": "npm run setup-db --prefix backend",
+    "seed": "npm run seed --prefix backend",
+    "lint": "npm run lint --prefix frontend",
+    "build": "npm run build --prefix frontend",
+    "package:zip": "python scripts/package_zip.py"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

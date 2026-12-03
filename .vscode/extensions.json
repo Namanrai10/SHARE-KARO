@@ -1,0 +1,14 @@
+{
+  "recommendations": [
+    "dbaeumer.vscode-eslint",
+    "esbenp.prettier-vscode",
+    "bradlc.vscode-tailwindcss",
+    "dsznajder.es7-react-js-snippets",
+    "rangav.vscode-thunder-client",
+    "cweijan.vscode-mysql-client2",
+    "eamodio.gitlens",
+    "ms-python.python",
+    "mikestead.dotenv",
+    "lokalise.i18n-ally"
+  ]
+}

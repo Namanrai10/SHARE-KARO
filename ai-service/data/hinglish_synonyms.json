@@ -1,0 +1,15 @@
+{
+  "kitab": ["book", "textbook"], "kitabe": ["books", "textbooks"], "kitaben": ["books", "textbooks"],
+  "pustak": ["book", "textbook"], "pustake": ["books", "textbooks"], "chargar": ["charger"],
+  "charger": ["charger", "charging cable"], "kalkulator": ["calculator", "scientific calculator"],
+  "ganak": ["calculator"], "auzar": ["tools", "tool kit"], "aujaar": ["tools", "tool kit"],
+  "khel": ["sports", "sports equipment"], "ball": ["sports ball", "football", "tennis ball"],
+  "football": ["soccer ball"], "danda": ["bat", "racket"], "copy": ["notebook", "exercise book"],
+  "kalam": ["pen", "pencil"], "pen": ["pen", "stationery"], "bag": ["backpack", "bag"],
+  "camera": ["camera", "photography equipment"], "projector": ["projector", "presentation"],
+  "machine": ["tool", "equipment"], "lab": ["laboratory equipment", "lab equipment"],
+  "free": ["free", "no cost"], "muft": ["free", "no cost"], "sasta": ["low cost", "cheap"],
+  "near": ["nearby", "close"], "paas": ["nearby", "close"], "chahiye": ["need", "looking for"],
+  "udhaar": ["borrow", "rental"], "kiraye": ["rent", "rental"], "din": ["days", "day"],
+  "hafte": ["weeks", "week"]
+}

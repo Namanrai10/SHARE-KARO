@@ -1,0 +1,30 @@
+services:
+  mysql:
+    image: mysql:8.4
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:-sharekaro_local_root}
+      MYSQL_DATABASE: ${DB_NAME:-sharekaro}
+      MYSQL_USER: ${DB_USER:-sharekaro}
+      MYSQL_PASSWORD: ${DB_PASSWORD:-sharekaro_local}
+    ports:
+      - "3306:3306"
+    volumes:
+      - sharekaro_mysql:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "127.0.0.1", "-uroot", "-p$${MYSQL_ROOT_PASSWORD}"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  adminer:
+    image: adminer:4
+    restart: unless-stopped
+    ports:
+      - "8080:8080"
+    depends_on:
+      mysql:
+        condition: service_healthy
+
+volumes:
+  sharekaro_mysql:

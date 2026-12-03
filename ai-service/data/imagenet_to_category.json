@@ -1,0 +1,10 @@
+{
+  "books": ["book jacket", "comic book", "notebook", "menu", "paperback"],
+  "electronics": ["laptop", "desktop computer", "monitor", "mouse", "cellular telephone", "telephone", "keyboard", "calculator", "projector", "printer", "radio", "television", "modem", "hard disc", "hand-held computer"],
+  "tools": ["screwdriver", "hammer", "power drill", "wrench", "saw", "tool kit", "hatchet", "pick", "shovel", "nail", "screw"],
+  "sports": ["tennis ball", "tennis racket", "racket", "soccer ball", "football", "basketball", "volleyball", "baseball", "golf ball", "puck"],
+  "stationery": ["pencil", "pencil box", "pencil sharpener", "pen", "ballpoint", "ruler", "rubber eraser", "envelope", "binder", "notebook"],
+  "kitchen": ["mixing bowl", "measuring cup", "pressure cooker", "frying pan", "pot", "teapot", "espresso maker", "microwave", "refrigerator", "spatula", "ladle", "toaster", "plate rack"],
+  "lab-equipment": ["microscope", "Petri dish", "test tube", "lab coat", "syringe", "oscilloscope", "stethoscope", "beaker", "vial", "laboratory"],
+  "others": ["backpack", "umbrella", "tent", "camera", "tripod", "guitar", "bicycle", "suitcase", "lamp", "chair"]
+}

@@ -1,0 +1,17 @@
+[
+  {"query": "calculator chahiye 2 din ke liye", "category": "electronics"},
+  {"query": "scientific calculator", "category": "electronics"},
+  {"query": "kitab for engineering", "category": "books"},
+  {"query": "textbook chahiye", "category": "books"},
+  {"query": "badminton racket", "category": "sports"},
+  {"query": "football for weekend", "category": "sports"},
+  {"query": "soldering iron tool", "category": "tools"},
+  {"query": "power drill machine", "category": "tools"},
+  {"query": "notebook and pen", "category": "stationery"},
+  {"query": "drawing set", "category": "stationery"},
+  {"query": "pressure cooker", "category": "kitchen"},
+  {"query": "mixing bowl for cooking", "category": "kitchen"},
+  {"query": "lab equipment microscope", "category": "lab-equipment"},
+  {"query": "arduino starter kit", "category": "lab-equipment"},
+  {"query": "camera tripod", "category": "others"}
+]

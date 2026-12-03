@@ -1,0 +1,45 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "ShareKaro: start all services",
+      "type": "npm",
+      "script": "dev",
+      "problemMatcher": [],
+      "isBackground": true
+    },
+    {
+      "label": "ShareKaro: start backend",
+      "type": "npm",
+      "script": "dev:backend",
+      "problemMatcher": [],
+      "isBackground": true
+    },
+    {
+      "label": "ShareKaro: start frontend",
+      "type": "npm",
+      "script": "dev:frontend",
+      "problemMatcher": [],
+      "isBackground": true
+    },
+    {
+      "label": "ShareKaro: start AI service",
+      "type": "npm",
+      "script": "dev:ai",
+      "problemMatcher": [],
+      "isBackground": true
+    },
+    {
+      "label": "ShareKaro: setup database",
+      "type": "npm",
+      "script": "setup-db",
+      "problemMatcher": []
+    },
+    {
+      "label": "ShareKaro: seed database",
+      "type": "npm",
+      "script": "seed",
+      "problemMatcher": []
+    }
+  ]
+}
